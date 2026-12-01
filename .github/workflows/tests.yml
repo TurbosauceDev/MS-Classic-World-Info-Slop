@@ -39,7 +39,7 @@ jobs:
               node:tests/polish.js node:tests/questlog.js node:tests/lint_test.js
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: 22 }
       # versions live in the root package.json (tests/pins.test.js): an unpinned install picks up each release the day it ships
       - run: npm ci --ignore-scripts --no-audit --no-fund && npx playwright install --with-deps chromium
