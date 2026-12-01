@@ -80,7 +80,7 @@ jobs:
       # deploy-pages caps its own wait at 10 min (MAX_TIMEOUT, a bigger `timeout` is clamped), cancels and fails the run.
       # Seen 11-05, 11-07, 11-10 with an unchanged ~10.7 MB artifact. Retry once with the same artifact before going red.
       - id: dep
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         continue-on-error: true
       # wait before the retry: 11-11 the upload step had just finished, deploy-pages found 0 artifacts named github-pages
       # (metadata not visible yet), and the retry hit the same error 0 s later, so the run went red on a good artifact.
@@ -89,5 +89,5 @@ jobs:
         run: sleep 60
       - id: dep2
         if: steps.dep.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
