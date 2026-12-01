@@ -44,7 +44,7 @@ jobs:
     defaults: { run: { working-directory: tracker } }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - run: npm install
       - run: npm run data
@@ -73,7 +73,7 @@ jobs:
     defaults: { run: { working-directory: tracker } }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - run: npm install --no-save --ignore-scripts playwright@$(node -p "require('../package.json').devDependencies.playwright") && npx playwright install --with-deps chromium
       - run: npm run data

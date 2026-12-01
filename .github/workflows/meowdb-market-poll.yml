@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with: { ref: main, ssh-key: "${{ secrets.POLL_DEPLOY_KEY }}" }   # deploy key: the one actor main's ruleset lets push
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - run: npm i --no-save playwright@1.64.1 && npx playwright install --with-deps chromium   # pinned (was latest)
         timeout-minutes: 12
