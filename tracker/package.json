@@ -14,7 +14,7 @@
   "dependencies": {
     "@tesseract.js-data/eng": "1.0.0",
     "electron-updater": "6.8.11",
-    "koffi": "3.3.6",
+    "koffi": "3.3.8",
     "onnxruntime-node": "1.31.1",
     "tesseract.js": "7.0.0"
   },
